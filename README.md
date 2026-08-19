@@ -2,9 +2,9 @@
 Mettre en place une infrastructure moderne ,sécurisée et évolutive permettant: Une gestion centralisée des utilisateurs et des ressources , Une segmentation réseau pour améliorer la sécurité , Une administration simplifiée , Une haute disponibilité des services
 
 ## Equipe Projet (Groupe03)
- *Remy SPETZ
- *Lakshmi MAKARLA
- *Loïc PHILIPPE
+ *Lakshmi MAKARLA -Rôle dans le Projet - Technicienne  ; Taches Réalisée - Conception Réseau et Administration
+ *Remi SPETZ -Rôle dans le Projet - Technicien  ; Taches Réalisée - Réseau Windows et Active Directory
+ *Loïc PHILIPPE -Rôle dans le Projet - Technicien ; Taches Réalisée - Documentation
 
 ## Aperçu du Projet
 * **Réseau et Sécurité :** Segmentation par VLANS, pare-feu Pfsense, réglés de filtrage.
